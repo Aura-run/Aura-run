@@ -33,25 +33,11 @@ A business is a set of decisions made under uncertainty, and reporting exists to
 
 ### Claims, and what holds them
 
-```text
-  CLAIM                              EVIDENCE
-  ---------------------------------  ------------------------------------------------
-  "This transaction is fraud."       SENTINEL · 2.1M+ transactions · ROC AUC 0.993
-                                     97% precision on consensus alerts
-                                     cost-sensitive threshold: modelled cost -34.2%
-
-  "The team is on target."           Daily KPI report · 12 reps · all of Saudi Arabia
-                                     on leadership's desk before midday
-
-  "The prescription was dispensed."  VexaRx · each prescription reconciled
-                                     against distributor sales · no patient data
-
-  "The answer is in your notes."     Eulen · Arabic and English
-                                     every answer cites its exact source
-
-  "The pipeline ran clean."          Waseet · star schema · idempotent daily ETL
-                                     21,051 rows · zero duplicates on rerun
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/claims-v1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/claims-v1-light.svg">
+  <img alt="Five claims and the evidence behind each: SENTINEL fraud detection on 2.1M+ transactions with ROC AUC 0.993; a daily KPI report for 12 reps across Saudi Arabia; VexaRx prescription reconciliation; Eulen bilingual answers with sources; Waseet ETL with 21,051 rows and zero duplicates on rerun." src="assets/claims-v1-dark.svg" width="100%">
+</picture>
 
 Eulen lives at **[eulen.ai](https://eulen.ai)** and VexaRx at **[vexarx.com](https://vexarx.com)**, both built at Aimware Labs.
 
@@ -59,14 +45,11 @@ Eulen lives at **[eulen.ai](https://eulen.ai)** and VexaRx at **[vexarx.com](htt
 
 ### Instruments
 
-```text
-  ANALYSIS    SQL · Excel · Python (Pandas, NumPy) · statistics · EDA
-  REPORTING   Power BI · KPI design · Plotly · Matplotlib · Streamlit
-  DATA        PostgreSQL · ETL · data quality · reconciliation · Airflow · PySpark
-  MODELS      scikit-learn · XGBoost · Isolation Forest · SMOTE · SHAP
-  AI          agents · specification-first workflows · prompt chaining
-              Claude Code · Codex · Command Code · Gemini
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/instruments-v1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/instruments-v1-light.svg">
+  <img alt="Toolkit. Analysis: SQL, Excel, Python, Pandas, NumPy, statistics, EDA. Reporting: Power BI, KPI design, Plotly, Matplotlib, Streamlit. Data: PostgreSQL, ETL, data quality, reconciliation, Airflow, PySpark. Models: scikit-learn, XGBoost, Isolation Forest, SMOTE, SHAP. AI: agents, specification-first, prompt chaining, Claude Code, Codex, Command Code, Gemini." src="assets/instruments-v1-dark.svg" width="100%">
+</picture>
 
 <br>
 
