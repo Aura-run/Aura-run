@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=2">
-  <img alt="Mohammed Taqatqa. Data analyst / Data scientist. Every number is a claim. I find out which ones hold." src="assets/header-dark.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/signal-light.svg">
+  <img alt="Mohammed Taqatqa. Data analyst / Data scientist. Every number is a claim. I find out which ones hold." src="assets/signal-dark.svg" width="100%">
 </picture>
 
 <br>
