@@ -9,7 +9,6 @@
 @keyframes play{0%{opacity:1}4.1667%{opacity:0}100%{opacity:0}}
 .pulse{animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
-@media (prefers-reduced-motion:reduce){.f{animation:none}.f0{opacity:1}.pulse{animation:none}}
 </style>
 <rect width="1280" height="420" fill="#fff"/>
 <g fill="rgba(0,0,0,.10)">
