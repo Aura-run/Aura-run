@@ -1,41 +1,90 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
-  <img alt="Mohammed Taqatqa. Data analyst / Data scientist. Every number is a claim. Mine hold up." src="assets/header-dark.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Mohammed Taqatqa. Data analyst / Data scientist. Every number is a claim. I find out which ones hold." src="assets/header-dark.svg" width="100%">
 </picture>
 
 <br>
 
-Data analyst and data scientist with more than three years of commercial analytics for a pharmaceutical field force across Saudi Arabia, and an MSc in Data Analytics (Merit) from London Metropolitan University.
+### I. On numbers
 
-I turn operational data into reporting that leadership acts on, and I build explainable models for problems where a wrong answer is expensive. I work with AI the way an engineer works with an instrument: specified, staged and verified, never taken on faith.
+A number is never only a number. It is a claim about the world, compressed until it fits in a cell, and it arrives stripped of the doubt it was born with. Somewhere behind every total there is a person who counted, a system that rounded and a definition that someone chose. My work starts where the number arrives. It ends when I know whether the number deserves to be believed.
+
+> *"Not everything that can be counted counts, and not everything that counts can be counted."*
+> <br><sub>WILLIAM BRUCE CAMERON</sub>
+
+### II. On risk
+
+Risk does not live in the average. It lives in the tail, in the one week, the one transaction or the one assumption that the average was built to hide. An analyst who reports only the mean has described the river and forgotten its depth.
+
+> *"Never cross a river if it is on average four feet deep."*
+> <br><sub>NASSIM NICHOLAS TALEB</sub>
+
+> *"Risk comes from not knowing what you're doing."*
+> <br><sub>WARREN BUFFETT</sub>
+
+### III. On models
+
+A model is an argument written in mathematics. It earns trust the way any argument does: by showing its reasons. That is why I built SENTINEL, my MSc dissertation in Data Analytics at London Metropolitan University (awarded with Merit), to explain every alert it raises. A fraud score without a reason is only a louder guess.
+
+> *"All models are wrong, but some are useful."*
+> <br><sub>GEORGE E. P. BOX</sub>
+
+### IV. On machines
+
+I work with AI the way an engineer works with an instrument: specified before it runs, staged while it runs and verified after. The machine is fast. It is also confident in ways it has not earned. The discipline is to never let its speed stand in for my judgment.
+
+> *"The first principle is that you must not fool yourself, and you are the easiest person to fool."*
+> <br><sub>RICHARD FEYNMAN</sub>
+
+### V. On business
+
+A business is a set of decisions made under uncertainty, and reporting exists to make those decisions slightly less blind. For three years I reported on a pharmaceutical field force across Saudi Arabia, and I learned that the most valuable report is not the most complete one. It is the one that arrives before the decision does.
+
+> *"There is nothing so useless as doing efficiently that which should not be done at all."*
+> <br><sub>PETER DRUCKER</sub>
+
+<br>
+
+### Claims, and what holds them
+
+```text
+  CLAIM                              EVIDENCE
+  ---------------------------------  ------------------------------------------------
+  "This transaction is fraud."       SENTINEL · 2.1M+ transactions · ROC AUC 0.993
+                                     97% precision on consensus alerts
+                                     cost-sensitive threshold: modelled cost -34.2%
+
+  "The team is on target."           Daily KPI report · 12 reps · all of Saudi Arabia
+                                     on leadership's desk before midday
+
+  "The prescription was dispensed."  VexaRx · each prescription reconciled
+                                     against distributor sales · no patient data
+
+  "The answer is in your notes."     Eulen · Arabic and English
+                                     every answer cites its exact source
+
+  "The pipeline ran clean."          Waseet · star schema · idempotent daily ETL
+                                     21,051 rows · zero duplicates on rerun
+```
+
+Eulen lives at **[eulen.ai](https://eulen.ai)** and VexaRx at **[vexarx.com](https://vexarx.com)**, both built at Aimware Labs.
+
+<br>
+
+### Instruments
+
+```text
+  ANALYSIS    SQL · Excel · Python (Pandas, NumPy) · statistics · EDA
+  REPORTING   Power BI · KPI design · Plotly · Matplotlib · Streamlit
+  DATA        PostgreSQL · ETL · data quality · reconciliation · Airflow · PySpark
+  MODELS      scikit-learn · XGBoost · Isolation Forest · SMOTE · SHAP
+  AI          agents · specification-first workflows · prompt chaining
+              Claude Code · Codex · Command Code · Gemini
+```
+
+<br>
 
 **[Portfolio](https://aura-run.github.io/moe-portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohammed-taqatqa-2b9922219/)** &nbsp;·&nbsp; Amman, Jordan &nbsp;·&nbsp; Open to roles in Saudi Arabia, the UAE and Jordan
 
-<br>
-
-### Selected work
-
-| Project | What it shows |
-| :-- | :-- |
-| **SENTINEL**<br><sub>Explainable fraud detection · MSc dissertation</sub> | Hybrid card-fraud system on 2.1M+ transactions. ROC AUC 0.993, 97% precision on consensus alerts, and a cost-sensitive threshold that cut modelled fraud cost by 34.2%. Every alert is explained with SHAP. |
-| **Daily KPI report**<br><sub>Sure Marketing & Scientific Research · Saudi market</sub> | One report for a 12-person field team covering all of Saudi Arabia, delivered to leadership before midday every working day. |
-| **Eulen**<br><sub>Aimware Labs · [eulen.ai](https://eulen.ai)</sub> | A bilingual Arabic/English AI study assistant that answers from the student's own material, with the exact source of every answer. |
-| **VexaRx**<br><sub>Aimware Labs · [vexarx.com](https://vexarx.com)</sub> | Prescription-to-dispense analytics that reconciles each prescription against distributor sales to expose leakage. No patient data stored. |
-| **Waseet**<br><sub>Logistics data platform · PSUT</sub> | A star-schema warehouse and idempotent daily ETL for parcel scans across five countries: 21,051 rows, zero duplicates on rerun, 10 data-quality rules. |
-
-<br>
-
-### Toolkit
-
-| Area | Tools |
-| :-- | :-- |
-| <sub>ANALYSIS</sub> | SQL · Excel · Python (Pandas, NumPy) · descriptive statistics · exploratory data analysis |
-| <sub>REPORTING</sub> | Power BI · KPI design · management reporting · Plotly · Matplotlib · Streamlit |
-| <sub>DATA</sub> | PostgreSQL · ETL · data quality checks · reconciliation · Airflow · PySpark |
-| <sub>ML</sub> | scikit-learn · XGBoost · Isolation Forest · SMOTE · cost-sensitive thresholds · SHAP |
-| <sub>AI</sub> | AI agents · specification-first workflows · prompt chaining · Claude Code · Codex · Command Code · Gemini · Eulen |
-
-<br>
-
-<sub>MSc Data Analytics (Merit), London Metropolitan University &nbsp;·&nbsp; BSc Business Information Technology, PSUT &nbsp;·&nbsp; Arabic native, English fluent</sub>
+<sub>SIGNAL / NOISE &nbsp;·&nbsp; CLAIM / EVIDENCE &nbsp;·&nbsp; RISK / RETURN</sub>
