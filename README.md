@@ -44,8 +44,6 @@
   <img alt="Five claims and the evidence behind each: SENTINEL fraud detection on 2.1M+ transactions with ROC AUC 0.993; a daily KPI report for 12 reps across Saudi Arabia; VexaRx prescription reconciliation; Eulen bilingual answers with sources; Waseet ETL with 21,051 rows and zero duplicates on rerun." src="assets/claims-v2-dark.svg" width="100%">
 </picture>
 
-Eulen lives at **[eulen.ai](https://eulen.ai)** and VexaRx at **[vexarx.com](https://vexarx.com)**, both built at Aimware Labs.
-
 <br>
 
 <picture>
@@ -56,6 +54,11 @@ Eulen lives at **[eulen.ai](https://eulen.ai)** and VexaRx at **[vexarx.com](htt
 
 <br>
 
-**[Portfolio](https://aura-run.github.io/moe-portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohammed-taqatqa-2b9922219/)** &nbsp;·&nbsp; Amman, Jordan &nbsp;·&nbsp; Open to roles in Saudi Arabia, the UAE and Jordan
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/elsewhere-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/elsewhere-v1-light.svg"><img alt="VIII. Elsewhere. Available. Amman, Jordan. Open to roles in Saudi Arabia, the UAE and Jordan. Signal / noise, claim / evidence, risk / return." src="assets/elsewhere-v1-dark.svg" width="100%"></picture>
 
-<sub>SIGNAL / NOISE &nbsp;·&nbsp; CLAIM / EVIDENCE &nbsp;·&nbsp; RISK / RETURN</sub>
+<p>
+<a href="https://aura-run.github.io/moe-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-portfolio-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tile-portfolio-v1-light.svg"><img alt="Portfolio: case studies" src="assets/tile-portfolio-v1-dark.svg" width="24%"></picture></a>
+<a href="https://www.linkedin.com/in/mohammed-taqatqa-2b9922219/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-linkedin-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tile-linkedin-v1-light.svg"><img alt="LinkedIn profile" src="assets/tile-linkedin-v1-dark.svg" width="24%"></picture></a>
+<a href="https://eulen.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-eulen-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tile-eulen-v1-light.svg"><img alt="Eulen, built at Aimware Labs: eulen.ai" src="assets/tile-eulen-v1-dark.svg" width="24%"></picture></a>
+<a href="https://vexarx.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-vexarx-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tile-vexarx-v1-light.svg"><img alt="VexaRx, built at Aimware Labs: vexarx.com" src="assets/tile-vexarx-v1-dark.svg" width="24%"></picture></a>
+</p>
