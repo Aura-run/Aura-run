@@ -38,24 +38,20 @@
 
 <br>
 
-### Claims, and what holds them
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/claims-v1-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/claims-v1-light.svg">
-  <img alt="Five claims and the evidence behind each: SENTINEL fraud detection on 2.1M+ transactions with ROC AUC 0.993; a daily KPI report for 12 reps across Saudi Arabia; VexaRx prescription reconciliation; Eulen bilingual answers with sources; Waseet ETL with 21,051 rows and zero duplicates on rerun." src="assets/claims-v1-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/claims-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/claims-v2-light.svg">
+  <img alt="Five claims and the evidence behind each: SENTINEL fraud detection on 2.1M+ transactions with ROC AUC 0.993; a daily KPI report for 12 reps across Saudi Arabia; VexaRx prescription reconciliation; Eulen bilingual answers with sources; Waseet ETL with 21,051 rows and zero duplicates on rerun." src="assets/claims-v2-dark.svg" width="100%">
 </picture>
 
 Eulen lives at **[eulen.ai](https://eulen.ai)** and VexaRx at **[vexarx.com](https://vexarx.com)**, both built at Aimware Labs.
 
 <br>
 
-### Instruments
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/instruments-v1-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/instruments-v1-light.svg">
-  <img alt="Toolkit. Analysis: SQL, Excel, Python, Pandas, NumPy, statistics, EDA. Reporting: Power BI, KPI design, Plotly, Matplotlib, Streamlit. Data: PostgreSQL, ETL, data quality, reconciliation, Airflow, PySpark. Models: scikit-learn, XGBoost, Isolation Forest, SMOTE, SHAP. AI: agents, specification-first, prompt chaining, Claude Code, Codex, Command Code, Gemini." src="assets/instruments-v1-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/instruments-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/instruments-v2-light.svg">
+  <img alt="Toolkit. Analysis: SQL, Excel, Python, Pandas, NumPy, statistics, EDA. Reporting: Power BI, KPI design, Plotly, Matplotlib, Streamlit. Data: PostgreSQL, ETL, data quality, reconciliation, Airflow, PySpark. Models: scikit-learn, XGBoost, Isolation Forest, SMOTE, SHAP. AI: agents, specification-first, prompt chaining, Claude Code, Codex, Command Code, Gemini." src="assets/instruments-v2-dark.svg" width="100%">
 </picture>
 
 <br>
