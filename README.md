@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/signal-light.svg">
-  <img alt="Mohammed Taqatqa. Data analyst / Data scientist. Every number is a claim. I find out which ones hold." src="assets/signal-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-v3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/signal-v3-light.svg">
+  <img alt="Mohammed Taqatqa. Data analyst / Data scientist. Every number is a claim. I find out which ones hold." src="assets/signal-v3-dark.svg" width="100%">
 </picture>
 
 <br>
@@ -10,9 +10,6 @@
 
 A number is never only a number. It is a claim about the world, compressed until it fits in a cell, and it arrives stripped of the doubt it was born with. Somewhere behind every total there is a person who counted, a system that rounded and a definition that someone chose. My work starts where the number arrives. It ends when I know whether the number deserves to be believed.
 
-> *"Not everything that can be counted counts, and not everything that counts can be counted."*
-> <br><sub>WILLIAM BRUCE CAMERON</sub>
-
 ### II. On risk
 
 Risk does not live in the average. It lives in the tail, in the one week, the one transaction or the one assumption that the average was built to hide. An analyst who reports only the mean has described the river and forgotten its depth.
@@ -20,29 +17,17 @@ Risk does not live in the average. It lives in the tail, in the one week, the on
 > *"Never cross a river if it is on average four feet deep."*
 > <br><sub>NASSIM NICHOLAS TALEB</sub>
 
-> *"Risk comes from not knowing what you're doing."*
-> <br><sub>WARREN BUFFETT</sub>
-
 ### III. On models
 
 A model is an argument written in mathematics. It earns trust the way any argument does: by showing its reasons. That is why I built SENTINEL, my MSc dissertation in Data Analytics at London Metropolitan University (awarded with Merit), to explain every alert it raises. A fraud score without a reason is only a louder guess.
-
-> *"All models are wrong, but some are useful."*
-> <br><sub>GEORGE E. P. BOX</sub>
 
 ### IV. On machines
 
 I work with AI the way an engineer works with an instrument: specified before it runs, staged while it runs and verified after. The machine is fast. It is also confident in ways it has not earned. The discipline is to never let its speed stand in for my judgment.
 
-> *"The first principle is that you must not fool yourself, and you are the easiest person to fool."*
-> <br><sub>RICHARD FEYNMAN</sub>
-
 ### V. On business
 
 A business is a set of decisions made under uncertainty, and reporting exists to make those decisions slightly less blind. For three years I reported on a pharmaceutical field force across Saudi Arabia, and I learned that the most valuable report is not the most complete one. It is the one that arrives before the decision does.
-
-> *"There is nothing so useless as doing efficiently that which should not be done at all."*
-> <br><sub>PETER DRUCKER</sub>
 
 <br>
 
